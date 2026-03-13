@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indie Game Reviews | Recommendations</title>
+    <link rel="stylesheet/less" type="text/css" href="./less/styles.less">
+    <script src="https://cdn.jsdelivr.net/npm/less"></script>
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <a class="hamburger" href="#navbar">
+            <i class="fa fa-bars"></i>
+        </a>
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="recommendations.html" class="active">Recommendations</a></li>
+            </ul>
+            <a class="close" href="#">
+                <i class="fa fa-close"></i>
+            </a>
+        </nav>
+    </header>
+
+    <div class="title">
+        <h1><i class="fa fa-star"></i> Recommendations</h1>
+        <p>Share your favorite indie game!</p>
+    </div>
+
+    <!-- Form -->
+    <div class="form">
+        <h2><i class="fa fa-paper-plane"></i> Recommend An Indie Game</h2>
+        <form id="recommendation-form" action="#" method="post">
+            <div class="form-area">
+                <label for="visitor-name">Your Name</label>
+                <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-area">
+                <label for="game-title">Game Title</label>
+                <input type="text" id="game-title" name="game-title" placeholder="What game do you recommend?" required>
+            </div>
+
+            <div class="form-area">
+                <label for="recommendation-reason">Why Do You Recommend It?</label>
+                <textarea id="recommendation-reason" name="recommendation-reason" placeholder="Tell us what makes this game special..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="social">
+            <a href="#" aria-label="Twitter">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#" aria-label="Discord">
+                <i class="fa-brands fa-discord"></i>
+            </a>
+            <a href="#" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+        <p>&copy; 2025 Indie Game Reviews. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
